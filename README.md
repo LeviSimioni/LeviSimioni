@@ -12,4 +12,4 @@
 
 #### Links
 - [Contra Portfolio](https://contra.com/levi_simioni_)
-- [LinkedIn](COLOQUE-AQUI-O-LINK-DO-SEU-LINKEDIN)
+- [LinkedIn](https://www.linkedin.com/in/levi-simioni-1381a9427/)
